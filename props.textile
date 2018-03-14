@@ -6,7 +6,8 @@ function FancyBorder(props) {
       {props.children}
     </div>
   );
-}
+}</code></pre>
+<pre><code>
 <FancyBorder color="blue">
       <h1 className="Dialog-title">
         Welcome
