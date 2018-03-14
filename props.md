@@ -1,5 +1,4 @@
 ### 1、props.children可将子元素直接传递到输出；
-`
 function FancyBorder(props) {
   return (
     <div className={'FancyBorder FancyBorder-' + props.color}>
@@ -7,8 +6,7 @@ function FancyBorder(props) {
     </div>
   );
 }
-`
-`
+
 <FancyBorder color="blue">
       <h1 className="Dialog-title">
         Welcome
@@ -17,4 +15,3 @@ function FancyBorder(props) {
         Thank you for visiting our spacecraft!
       </p>
     </FancyBorder>
-`
