@@ -1,0 +1,49 @@
+1、event.target.name，可获取控件的name属性；
+2、es6语法。动态设置对象属性的值。
+<pre><code>
+this.setState({
+  [name]: value
+});
+</code></pre>
+
+3、es5语法。
+<pre><code>
+var partialState = {};
+partialState[name] = value;
+this.setState(partialState);
+</code></pre>
+
+4、实例
+<pre><code>
+handleInputChange(event) {
+    const target = event.target;
+    const value = target.type === 'checkbox' ? target.checked : target.value;
+    const name = target.name;
+
+    this.setState({
+      [name]: value
+    });
+  }
+...
+
+...
+<form>
+        <label>
+          Is going:
+          <input
+            name="isGoing"
+            type="checkbox"
+            checked={this.state.isGoing}
+            onChange={this.handleInputChange} />
+        </label>
+        <br />
+        <label>
+          Number of guests:
+          <input
+            name="numberOfGuests"
+            type="number"
+            value={this.state.numberOfGuests}
+            onChange={this.handleInputChange} />
+        </label>
+      </form>
+</code></pre>
