@@ -1,4 +1,4 @@
-### 1、props.children可将子元素直接传递到输出；
+1、props.children可将子元素直接传递到输出；
 <pre><code>
 function FancyBorder(props) {
   return (
